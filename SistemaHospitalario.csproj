@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <AssemblyTitle>Sistema Hospitalario</AssemblyTitle>
+    <AssemblyDescription>Sistema integral de gestión hospitalaria desarrollado en C# con Windows Forms</AssemblyDescription>
+    <AssemblyCompany>UNIDEP - Programación Orientada a Objetos</AssemblyCompany>
+    <AssemblyProduct>Sistema Hospitalario</AssemblyProduct>
+    <AssemblyCopyright>Copyright © 2024</AssemblyCopyright>
+    <AssemblyVersion>1.0.0.0</AssemblyVersion>
+    <FileVersion>1.0.0.0</FileVersion>
+    <StartupObject>SistemaHospitalario.Program</StartupObject>
+  </PropertyGroup>
+
+
+  <ItemGroup>
+    <Folder Include="Formularios\" />
+    <Folder Include="Modelos\" />
+    <Folder Include="Recursos\" />
+    <Folder Include="Utilidades\" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="9.4.0" />
+  </ItemGroup>
+
+</Project>

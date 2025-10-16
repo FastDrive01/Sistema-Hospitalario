@@ -1,0 +1,5 @@
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Final\SistemaHospitalario\ejecutable\SistemaHospitalario.exe
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Final\SistemaHospitalario\ejecutable\SistemaHospitalario.dll
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Final\SistemaHospitalario\ejecutable\SistemaHospitalario.deps.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Final\SistemaHospitalario\ejecutable\SistemaHospitalario.runtimeconfig.json
+C:\Users\DaniD\Downloads\UNIDEP\Programación Orientada a Objetos\Proyecto Final\SistemaHospitalario\ejecutable\SistemaHospitalario.pdb
